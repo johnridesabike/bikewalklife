@@ -33,7 +33,7 @@
     "express": "^5.2.1",
     "feather-icons": "^4.29.2",
     "html-minifier": "^4.0.0",
-    "next-tinacms-cloudinary": "^27.0.6",
+    "next-tinacms-cloudinary": "^27.0.7",
     "normalize.css": "^8.0.1",
     "pagefind": "^1.4.0",
     "postcss": "^8.5.23",
